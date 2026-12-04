@@ -763,11 +763,20 @@
   },
   {
     "date": "2026-12-17",
-    "icon": "🧩",
-    "title": "Topic announced a few weeks before the gathering",
-    "description": "",
-    "required_materials": [],
-    "nice_to_have_materials": [],
+    "icon": "⚡",
+    "title": "Lightbulb Moments with Paper Circuits",
+    "description": "Learn the basics of paper circuits and explore variations to find the right fit for your students! Participants will be introduced to basic supplies, quick start templates, and discuss troubleshooting tips and extension activities.",
+    "required_materials": [
+      "Paper- construction",
+      "printer",
+      "or cardstock all work great! Copper Tape with conductive adhesive- often found in science supply stores",
+      "online orders",
+      "electronics stores",
+      "garden stores LEDs- any color or size should work  3v button batteries"
+    ],
+    "nice_to_have_materials": [
+      "Markers or Crayons Paper Clips or Binder Clips Scotch Tape  Scissors"
+    ],
     "links": []
   },
   {
