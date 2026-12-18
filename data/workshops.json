@@ -763,28 +763,28 @@
   },
   {
     "date": "2026-12-17",
-    "icon": "⚡",
-    "title": "Lightbulb Moments with Paper Circuits",
-    "description": "Learn the basics of paper circuits and explore variations to find the right fit for your students! Participants will be introduced to basic supplies, quick start templates, and discuss troubleshooting tips and extension activities.",
+    "icon": "🧩",
+    "title": "Idea Moments with Paper Circuits",
+    "description": "Geeking out about paper circuits in every form you can think of!",
     "required_materials": [
-      "Paper- construction",
-      "printer",
-      "or cardstock all work great! Copper Tape with conductive adhesive- often found in science supply stores",
-      "online orders",
-      "electronics stores",
-      "garden stores LEDs- any color or size should work  3v button batteries"
+      "LEDs",
+      "Button Batteries",
+      "Paper",
+      "Copper Tape"
     ],
     "nice_to_have_materials": [
-      "Markers or Crayons Paper Clips or Binder Clips Scotch Tape  Scissors"
+      "Marker",
+      "Paper Clips",
+      "Tape"
     ],
     "links": [
       {
-        "label": "Google Drive file",
-        "url": "https://drive.google.com/file/d/1cUT9xDPjvW0zXD3YwTTXZ853NjNxSvbf/view?usp=drive_link"
+        "label": "Paper Circuits.pptx - Google Slides",
+        "url": "https://docs.google.com/presentation/d/1u38nmJ-9G-mNpGt1TLJvZnAd9Ujp0T6A/edit?usp=sharing&ouid=107525126303712773814&rtpof=true&sd=true"
       },
       {
-        "label": "Make Simple, Series and Parallel Paper Circuits | Makerspaces.com",
-        "url": "https://www.makerspaces.com/simple-series-and-parallel-paper-circuits/"
+        "label": "Paper Circuit Templates.pdf - Google Drive",
+        "url": "https://drive.google.com/file/d/1cUT9xDPjvW0zXD3YwTTXZ853NjNxSvbf/view?usp=sharing"
       }
     ]
   },
