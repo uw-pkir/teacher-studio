@@ -777,7 +777,16 @@
     "nice_to_have_materials": [
       "Markers or Crayons Paper Clips or Binder Clips Scotch Tape  Scissors"
     ],
-    "links": []
+    "links": [
+      {
+        "label": "Google Drive file",
+        "url": "https://drive.google.com/file/d/1cUT9xDPjvW0zXD3YwTTXZ853NjNxSvbf/view?usp=drive_link"
+      },
+      {
+        "label": "Make Simple, Series and Parallel Paper Circuits | Makerspaces.com",
+        "url": "https://www.makerspaces.com/simple-series-and-parallel-paper-circuits/"
+      }
+    ]
   },
   {
     "date": "2027-01-21",
